@@ -1,7 +1,5 @@
-GR Log Prediction for Hydrocarbon Zone Identification | Python, RF, k-NN, XGBoost, SVM GitHub
-• Developed a machine learning workflow to reconstruct missing Gamma Ray logs of the Ichthys Gas Field using
-multi-log data, achieving 97% accuracy with a Random Forest model.
-• Improved cross-well generalization to 85% by expanding the training pipeline from single-well to multi-well
-architecture, enhancing model robustness across varying well conditions.
-• Performed lithology classification using the GR predictor model to identify potential hydrocarbon zones and
-support subsurface geological interpretation.
+Well Log Data Analysis and Reservoir Characterization | (Python- Pandas, Matplotlib)
+* Integrated and analyzed well log data from CSV and LAS files to create composite logs (caliper, resistivity, lithology,
+sonic, porosity). Conducted quality control, identified outliers, and calculated total porosity and water saturation
+using density-neutron and Archie’s methods. Conducted both quantitative and qualitative interpretations,
+including fluid identification to distinguish hydrocarbon types.
